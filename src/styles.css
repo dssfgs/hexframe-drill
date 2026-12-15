@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Sora:wght@500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans TC", "Sora", sans-serif;
+  --font-display: "Sora", "Noto Sans TC", sans-serif;
+  --color-ink: #071119;
+  --color-ink-2: #0c1a24;
+  --color-panel: #122433;
+  --color-panel-2: #183044;
+  --color-line: #2c4a5e;
+  --color-mist: #e7f1f8;
+  --color-dim: #8eacbe;
+  --color-signal: #e4b667;
+  --color-signal-ink: #1c1408;
+  --color-cinnabar: #e15b4c;
+  --color-steel: #4aa3e0;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-ink);
+    color: var(--color-mist);
+    font-family: var(--font-sans);
+    min-height: 100%;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  body {
+    margin: 0;
+  }
+}
+
+@layer components {
+  .hf-btn {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--color-line);
+    background: var(--color-panel-2);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 560;
+    color: var(--color-mist);
+    transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+  }
+  .hf-btn:hover:not(:disabled) {
+    border-color: var(--color-signal);
+    color: var(--color-signal);
+  }
+  .hf-btn:disabled {
+    opacity: 0.4;
+  }
+  .hf-btn-primary {
+    border-color: var(--color-signal);
+    background: var(--color-signal);
+    color: var(--color-signal-ink);
+  }
+  .hf-btn-primary:hover:not(:disabled) {
+    background: #f0c98a;
+    color: var(--color-signal-ink);
+  }
+  .hf-btn-danger {
+    border-color: var(--color-cinnabar);
+    color: #ffd0ca;
+  }
+  .hf-input {
+    min-height: 2.75rem;
+    width: 100%;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--color-line);
+    background: var(--color-ink);
+    padding: 0.5rem 0.75rem;
+    color: var(--color-mist);
+  }
+  .hf-card {
+    border: 1px solid var(--color-line);
+    background: color-mix(in srgb, var(--color-panel) 92%, transparent);
+    border-radius: var(--radius-md);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

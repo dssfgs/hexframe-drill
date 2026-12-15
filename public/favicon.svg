@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="甲陣演習">
+  <rect width="32" height="32" rx="6" fill="#071119"/>
+  <polygon points="16,3.2 27.2,9.6 27.2,22.4 16,28.8 4.8,22.4 4.8,9.6" fill="#e4b667"/>
+  <polygon points="16,6.4 23.9,11.05 23.9,20.95 16,25.6" fill="#4aa3e0"/>
+  <polygon points="16,6.4 8.1,11.05 8.1,20.95 16,25.6" fill="#e15b4c"/>
+  <rect x="14.6" y="7.6" width="2.8" height="16.8" fill="#e4b667"/>
+</svg>
